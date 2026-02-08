@@ -4,6 +4,7 @@ import { useCRM } from "@/lib/crm-store";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { InsightsPanel } from "@/components/dashboard/insights-panel";
 import { PipelineSummary } from "@/components/dashboard/pipeline-summary";
+import { ActivityLogger } from "@/components/activity-logger";
 import { Users, Handshake, DollarSign, Target } from "lucide-react";
 
 export default function DashboardPage() {
@@ -45,7 +46,10 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">Dashboard</h1>
+      <div className="flex items-center justify-between">
+        <h1 className="text-2xl font-bold">Dashboard</h1>
+        <ActivityLogger />
+      </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map((stat) => (
