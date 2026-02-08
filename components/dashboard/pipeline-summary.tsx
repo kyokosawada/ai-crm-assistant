@@ -62,9 +62,9 @@ export function PipelineSummary() {
               className="fill-muted-foreground"
             />
             <Tooltip
-              formatter={(value: number, name: string) =>
+              formatter={(value, name) =>
                 name === "value"
-                  ? `$${value.toLocaleString()}`
+                  ? `$${Number(value).toLocaleString()}`
                   : value
               }
             />

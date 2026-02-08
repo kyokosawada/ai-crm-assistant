@@ -1,6 +1,6 @@
 import { ai, MODEL } from "@/lib/gemini";
+import { z } from "zod";
 import { leadScoreSchema } from "@/lib/schemas";
-import { zodToJsonSchema } from "zod-to-json-schema";
 import { NextRequest, NextResponse } from "next/server";
 
 export const maxDuration = 60;
@@ -36,7 +36,7 @@ Provide the score, reasoning, and key factors.`;
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(leadScoreSchema),
+        responseJsonSchema: z.toJSONSchema(leadScoreSchema),
       },
     });
 

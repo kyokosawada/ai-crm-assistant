@@ -1,6 +1,6 @@
 import { ai, MODEL } from "@/lib/gemini";
+import { z } from "zod";
 import { followUpSchema } from "@/lib/schemas";
-import { zodToJsonSchema } from "zod-to-json-schema";
 import { NextRequest, NextResponse } from "next/server";
 
 export const maxDuration = 60;
@@ -34,7 +34,7 @@ Return the email subject, body, and tone used.`;
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(followUpSchema),
+        responseJsonSchema: z.toJSONSchema(followUpSchema),
       },
     });
 

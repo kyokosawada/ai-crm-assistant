@@ -1,6 +1,6 @@
 import { ai, MODEL } from "@/lib/gemini";
+import { z } from "zod";
 import { summarySchema } from "@/lib/schemas";
-import { zodToJsonSchema } from "zod-to-json-schema";
 import { NextRequest, NextResponse } from "next/server";
 
 export const maxDuration = 60;
@@ -31,7 +31,7 @@ Provide:
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(summarySchema),
+        responseJsonSchema: z.toJSONSchema(summarySchema),
       },
     });
 

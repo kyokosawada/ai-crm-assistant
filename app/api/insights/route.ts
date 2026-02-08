@@ -1,6 +1,6 @@
 import { ai, MODEL } from "@/lib/gemini";
+import { z } from "zod";
 import { insightsSchema } from "@/lib/schemas";
-import { zodToJsonSchema } from "zod-to-json-schema";
 import { NextRequest, NextResponse } from "next/server";
 
 export const maxDuration = 60;
@@ -29,7 +29,7 @@ Provide 5-8 actionable insights. Include contactId and dealId where relevant (us
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(insightsSchema),
+        responseJsonSchema: z.toJSONSchema(insightsSchema),
       },
     });
 
