@@ -1,0 +1,22 @@
+[
+  { "id": "d1", "contactId": "c1", "title": "TechWave Data Pipeline Modernization", "value": 120000, "stage": "Negotiation", "probability": 75, "expectedClose": "2026-03-15", "createdAt": "2025-09-01T10:00:00Z" },
+  { "id": "d2", "contactId": "c2", "title": "InnovaTech API Integration Suite", "value": 45000, "stage": "Proposal", "probability": 50, "expectedClose": "2026-04-01", "createdAt": "2025-09-15T14:00:00Z" },
+  { "id": "d3", "contactId": "c3", "title": "Global Retail Digital Transformation", "value": 250000, "stage": "Qualified", "probability": 40, "expectedClose": "2026-06-30", "createdAt": "2025-10-01T09:00:00Z" },
+  { "id": "d4", "contactId": "c5", "title": "CloudNine Platform Migration", "value": 85000, "stage": "Proposal", "probability": 65, "expectedClose": "2026-03-30", "createdAt": "2025-10-10T10:00:00Z" },
+  { "id": "d5", "contactId": "c7", "title": "FinancePlus Analytics Dashboard", "value": 180000, "stage": "Negotiation", "probability": 80, "expectedClose": "2026-02-28", "createdAt": "2025-10-15T11:00:00Z" },
+  { "id": "d6", "contactId": "c9", "title": "HealthSys HIPAA-Compliant Suite", "value": 200000, "stage": "Qualified", "probability": 35, "expectedClose": "2026-07-15", "createdAt": "2025-10-20T09:00:00Z" },
+  { "id": "d7", "contactId": "c11", "title": "DataForge AI Enterprise License", "value": 95000, "stage": "Closed Won", "probability": 100, "expectedClose": "2026-01-15", "createdAt": "2025-11-01T08:00:00Z" },
+  { "id": "d8", "contactId": "c14", "title": "CyberGuard Security Integration", "value": 150000, "stage": "Proposal", "probability": 55, "expectedClose": "2026-05-01", "createdAt": "2025-11-05T10:00:00Z" },
+  { "id": "d9", "contactId": "c17", "title": "GulfCom Multi-Region Deployment", "value": 320000, "stage": "Lead", "probability": 20, "expectedClose": "2026-09-01", "createdAt": "2025-11-10T07:00:00Z" },
+  { "id": "d10", "contactId": "c21", "title": "LuxBrands White-Label Solution", "value": 500000, "stage": "Negotiation", "probability": 70, "expectedClose": "2026-04-15", "createdAt": "2025-11-15T14:00:00Z" },
+  { "id": "d11", "contactId": "c25", "title": "QuantumLeap Self-Hosted Enterprise", "value": 175000, "stage": "Proposal", "probability": 60, "expectedClose": "2026-05-30", "createdAt": "2025-11-20T08:00:00Z" },
+  { "id": "d12", "contactId": "c29", "title": "MegaBank Digital Transformation", "value": 450000, "stage": "Qualified", "probability": 45, "expectedClose": "2026-08-15", "createdAt": "2025-11-25T10:00:00Z" },
+  { "id": "d13", "contactId": "c32", "title": "Automate AI Sales Platform", "value": 65000, "stage": "Closed Won", "probability": 100, "expectedClose": "2026-01-30", "createdAt": "2025-12-01T11:00:00Z" },
+  { "id": "d14", "contactId": "c38", "title": "PharmaTech Commercial Suite", "value": 280000, "stage": "Lead", "probability": 15, "expectedClose": "2026-10-01", "createdAt": "2025-12-05T09:00:00Z" },
+  { "id": "d15", "contactId": "c4", "title": "StartupX Growth Package", "value": 15000, "stage": "Closed Lost", "probability": 0, "expectedClose": "2026-01-15", "createdAt": "2025-09-10T11:00:00Z" },
+  { "id": "d16", "contactId": "c44", "title": "EdgeNet Enterprise Sales Tools", "value": 110000, "stage": "Qualified", "probability": 50, "expectedClose": "2026-06-01", "createdAt": "2025-12-15T10:00:00Z" },
+  { "id": "d17", "contactId": "c49", "title": "QuantFin Premium Platform", "value": 350000, "stage": "Lead", "probability": 25, "expectedClose": "2026-08-01", "createdAt": "2025-12-28T08:00:00Z" },
+  { "id": "d18", "contactId": "c12", "title": "OldGuard Legacy Migration", "value": 55000, "stage": "Closed Lost", "probability": 0, "expectedClose": "2026-02-01", "createdAt": "2025-10-01T11:00:00Z" },
+  { "id": "d19", "contactId": "c35", "title": "Tokyo Digital Japan Launch", "value": 190000, "stage": "Negotiation", "probability": 65, "expectedClose": "2026-04-30", "createdAt": "2025-12-01T04:00:00Z" },
+  { "id": "d20", "contactId": "c19", "title": "RetailMax Inventory Integration", "value": 130000, "stage": "Proposal", "probability": 55, "expectedClose": "2026-05-15", "createdAt": "2025-11-01T11:00:00Z" }
+]

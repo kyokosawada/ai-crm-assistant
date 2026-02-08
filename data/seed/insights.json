@@ -1,0 +1,14 @@
+[
+  { "type": "risk", "title": "3 deals at risk of stalling", "description": "Deals with HealthSys, Global Retail, and MegaBank have had no activity in over 2 weeks. Consider scheduling follow-up calls to keep momentum.", "contactId": null, "dealId": null },
+  { "type": "risk", "title": "GulfCom deal needs attention", "description": "The multi-region deployment deal ($320K) is still in Lead stage with low probability. Fatima hasn't responded to the last email. Risk of going cold.", "contactId": "c17", "dealId": "d9" },
+  { "type": "risk", "title": "FinancePlus contract delayed", "description": "Lisa's legal team has been reviewing the contract for 3 weeks. The $180K deal may slip past Q1 if not followed up immediately.", "contactId": "c7", "dealId": "d5" },
+  { "type": "opportunity", "title": "LuxBrands ready to close", "description": "Amanda's white-label deal ($500K) is in final negotiation. All terms agreed. Push for signature this week.", "contactId": "c21", "dealId": "d10" },
+  { "type": "opportunity", "title": "5 contacts need follow-up", "description": "Tyler Brooks, Daniel Park, Brandon Scott, Ryan O'Malley, and Peter Collins showed interest but haven't been contacted in 3+ weeks.", "contactId": null, "dealId": null },
+  { "type": "opportunity", "title": "Expand DataForge AI account", "description": "Priya's team is expanding from 20 to 100 users. Great upsell opportunity for additional licenses and premium features.", "contactId": "c11", "dealId": "d7" },
+  { "type": "opportunity", "title": "QuantFin high-value prospect", "description": "Isaac Chang at QuantFin is interested in a $350K premium platform deal. Hedge fund clients have fast decision cycles. Prioritize this lead.", "contactId": "c49", "dealId": "d17" },
+  { "type": "action", "title": "Schedule demo for Tyler Brooks", "description": "Tyler from RapidGrowth requested a CRM-focused demo 3 weeks ago. No demo has been scheduled yet.", "contactId": "c10", "dealId": null },
+  { "type": "action", "title": "Send security docs to Alex Petrov", "description": "CyberGuard security review is complete but Alex is waiting for updated penetration test results before proceeding.", "contactId": "c14", "dealId": "d8" },
+  { "type": "action", "title": "Prepare Japan localization plan", "description": "Yuki's Tokyo Digital deal ($190K) depends on Japanese language support timeline. Need to provide a concrete localization roadmap.", "contactId": "c35", "dealId": "d19" },
+  { "type": "action", "title": "Follow up on MegaBank evaluation", "description": "Victoria mentioned evaluating 2 competitors. Need to schedule a competitive differentiation meeting before they decide.", "contactId": "c29", "dealId": "d12" },
+  { "type": "opportunity", "title": "Strong Q1 pipeline", "description": "Total pipeline value is $3.4M across 16 active deals. 4 deals worth $830K are in Negotiation stage with >65% probability.", "contactId": null, "dealId": null }
+]
